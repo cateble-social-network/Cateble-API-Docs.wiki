@@ -54,13 +54,13 @@ access_token - Токен пользователя,
 comment_id - ид комментария,
 message - текст
 
-## wall.deleteComment.php [Удаление комментария под постом ] НЕ ДОСТУПНО В СВЯЗИ С ТЕМ ЧТО НЕЛЬЗЯ УЗНАТЬ ИД КОММЕНТАРИЯ
+## wall.deleteComment [Удаление комментария под постом ] НЕ ДОСТУПНО В СВЯЗИ С ТЕМ ЧТО НЕЛЬЗЯ УЗНАТЬ ИД КОММЕНТАРИЯ
 Запрос: `https://api.cateble.orangestudio.ml/method/wall.deleteComment.php`
 GET параметры:
 access_token - Токен пользователя,
 comment_id - ид комментария
 
-## wall.createComment.php
+## wall.createComment [Создание комментария]
 Запрос: `https://api.cateble.orangestudio.ml/method/wall.deleteComment.php`
 GET параметры:
 access_token - Токен пользователя,
