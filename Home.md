@@ -61,7 +61,7 @@ access_token - Токен пользователя,
 comment_id - ид комментария
 
 ## wall.createComment [Создание комментария]
-Запрос: `https://api.cateble.orangestudio.ml/method/wall.deleteComment.php`
+Запрос: `https://api.cateble.orangestudio.ml/method/wall.createComment.php`
 GET параметры:
 access_token - Токен пользователя,
 message - сообщение,
