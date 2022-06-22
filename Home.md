@@ -6,13 +6,13 @@
 # Wall [Посты]
 ## wall.like [Лайкает пост]
 Запрос: `https://api.cateble.orangestudio.ml/method/wall.like.php`
-POST параметры:
+GET параметры:
 access_token - Токен пользователя,
 wall_id - ид поста
 
 ## wall.create [Создает пост]
 Запрос: `https://api.cateble.orangestudio.ml/method/wall.create.php`
-GET параметры:
+POST параметры:
 access_token - Токен пользователя,
 post - текст записи,
 category - категория поста,
