@@ -72,3 +72,28 @@ wall_id - ид поста
 Запрос: `https://api.cateble.orangestudio.ml/method/users.online.php`
 GET параметры:
 access_token - Токен пользователя
+
+## users.offline [Устанавливает статус: оффлайн]
+Запрос: `https://api.cateble.orangestudio.ml/method/users.offline.php`
+GET параметры:
+access_token - Токен пользователя
+
+## users.setInfo [Поставить данные профиля]
+Запрос: `https://api.cateble.orangestudio.ml/method/users.setInfo.php`
+GET параметры:
+access_token - Токен пользователя,
+first_name,
+last_name,
+interest,
+city,
+age,
+bdate,
+status,
+photo
+
+## users.search [Поиск среди пользователей]
+Запрос: `https://api.cateble.orangestudio.ml/method/users.search.php`
+GET параметры:
+access_token - Токен пользователя,
+q - что ищем,
+count - количество записей которые требуется отобразить
