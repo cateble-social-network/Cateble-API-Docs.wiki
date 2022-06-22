@@ -31,7 +31,9 @@ Get параметры: Нету
 ## wall.get [Много информации о постах на вашей странице (Вроде)]
 Запрос: `https://api.cateble.orangestudio.ml/method/wall.get.php`
 Get параметры:
-access_token - Токен пользователя
+access_token - Токен пользователя,
+user_id - ид пользователя ( Опционально, если не поставит соберёт со всей сетки)) ),
+count - количество записей которые отобразить
 
 ## wall.getComments [Получение комментариев с абсолютно любого поста]
 Запрос: `https://api.cateble.orangestudio.ml/method/wall.getComments.php`
@@ -43,6 +45,26 @@ wall_id - ид поста
 Запрос: `https://api.cateble.orangestudio.ml/method/wall.getById.php`
 Get параметры:
 access_token - Токен пользователя,
+wall_id - ид поста
+
+## wall.editComment [Редактирование комментария под постом] НЕ ДОСТУПНО В СВЯЗИ С ТЕМ ЧТО НЕЛЬЗЯ УЗНАТЬ ИД КОММЕНТАРИЯ
+Запрос: `https://api.cateble.orangestudio.ml/method/wall.editComment.php`
+POST параметры:
+access_token - Токен пользователя,
+comment_id - ид комментария,
+message - текст
+
+## wall.deleteComment.php [Удаление комментария под постом ] НЕ ДОСТУПНО В СВЯЗИ С ТЕМ ЧТО НЕЛЬЗЯ УЗНАТЬ ИД КОММЕНТАРИЯ
+Запрос: `https://api.cateble.orangestudio.ml/method/wall.deleteComment.php`
+GET параметры:
+access_token - Токен пользователя,
+comment_id - ид комментария
+
+## wall.createComment.php
+Запрос: `https://api.cateble.orangestudio.ml/method/wall.deleteComment.php`
+GET параметры:
+access_token - Токен пользователя,
+message - сообщение,
 wall_id - ид поста
 
 # Users [Пользователь]
